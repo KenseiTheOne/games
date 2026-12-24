@@ -1,0 +1,33 @@
+:root { --night: #0b2b33; --deep: #071d23; --card: #11383f; --line: #24555c; --text: #e9f3ee; --soft: #a9c6c1; --lamp: #ffc861; }
+* { box-sizing: border-box; }
+html { background: var(--deep); }
+/* An address that ends in #ru or #en shows that language only; the buttons above change it. Without an ending both are there, one after the other. */
+main:has(#ru:target) #en, main:has(#en:target) #ru { display: none; }
+/* So that the page opens at its top, with these buttons. */
+section { scroll-margin-top: 24rem; }
+body { margin: 0; font: 17px/1.65 "Nunito", ui-rounded, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--text);
+  background: radial-gradient(60rem 30rem at 50% -8rem, #23606a 0, transparent 70%), linear-gradient(var(--night), var(--deep)); background-repeat: no-repeat; min-height: 100vh; }
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1.1rem 4rem; }
+header { text-align: center; margin-bottom: 1.5rem; }
+header img { width: 96px; height: 96px; border-radius: 24px; box-shadow: 0 0 48px #ffc86155; }
+header p { margin: .6rem 0 0; font-weight: 800; font-size: 1.25rem; }
+nav { display: flex; justify-content: center; flex-wrap: wrap; gap: .6rem; margin: 1rem 0 0; }
+nav a { padding: .45rem 1.1rem; border-radius: 99px; background: var(--card); border: 1px solid var(--line); color: var(--text); text-decoration: none; font-weight: 700; }
+nav a:hover, nav a:focus-visible { border-color: var(--lamp); }
+section { background: color-mix(in srgb, var(--card) 82%, transparent); border: 1px solid var(--line); border-radius: 22px; padding: 1.4rem 1.5rem 1.6rem; margin-top: 1.4rem; }
+h1 { font-size: 1.75rem; line-height: 1.25; margin: 0; }
+h2 { font-size: 1.18rem; line-height: 1.35; margin: 1.9rem 0 .4rem; color: var(--lamp); }
+p { margin: .6rem 0; }
+ul { margin: .6rem 0; padding-left: 1.3rem; }
+li { margin: .3rem 0; }
+a { color: #8fe0c3; overflow-wrap: anywhere; }
+.date { color: var(--soft); margin-top: .3rem; }
+.short { border-left: 4px solid var(--lamp); padding: .1rem 0 .1rem 1rem; margin: 1.1rem 0; }
+#contact { text-align: center; }
+#contact h2 { margin-top: 0; }
+@media (max-width: 30rem) { body { font-size: 16px; } section { padding: 1.1rem 1.05rem 1.2rem; border-radius: 18px; } h1 { font-size: 1.45rem; } }
+@media print { body { background: #fff; color: #000; } section { border: 0; background: none; } h2 { color: #000; } a { color: #000; } nav { display: none; } }
+.games { list-style: none; padding: 0; margin: 1rem 0 0; }
+.games li { display: flex; align-items: center; gap: 1rem; margin: 0; }
+.games img { width: 72px; height: 72px; border-radius: 18px; flex: none; }
+.games b { display: block; font-size: 1.1rem; }
